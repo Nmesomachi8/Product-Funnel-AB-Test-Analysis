@@ -1,0 +1,1452 @@
+{
+  "dataset": {
+    "users": 22000,
+    "events": 67998,
+    "signup_start": "2026-01-01",
+    "signup_end": "2026-06-16",
+    "experiment_start": "2026-04-01",
+    "experiment_n": 11160
+  },
+  "funnel": [
+    {
+      "step": "signup",
+      "label": "Signup",
+      "users": 22000,
+      "pct_of_signups": 100.0,
+      "step_conversion_pct": 100.0,
+      "drop_off_users": 0
+    },
+    {
+      "step": "email_verified",
+      "label": "Email verified",
+      "users": 17805,
+      "pct_of_signups": 80.93181818181819,
+      "step_conversion_pct": 80.93181818181819,
+      "drop_off_users": 4195
+    },
+    {
+      "step": "onboarding_completed",
+      "label": "Onboarding completed",
+      "users": 12336,
+      "pct_of_signups": 56.07272727272728,
+      "step_conversion_pct": 69.28390901432182,
+      "drop_off_users": 5469
+    },
+    {
+      "step": "activated",
+      "label": "Activated",
+      "users": 8989,
+      "pct_of_signups": 40.85909090909091,
+      "step_conversion_pct": 72.86802853437095,
+      "drop_off_users": 3347
+    },
+    {
+      "step": "trial_started",
+      "label": "Trial started",
+      "users": 4963,
+      "pct_of_signups": 22.55909090909091,
+      "step_conversion_pct": 55.211925686950714,
+      "drop_off_users": 4026
+    },
+    {
+      "step": "paid_conversion",
+      "label": "Paid conversion",
+      "users": 1905,
+      "pct_of_signups": 8.65909090909091,
+      "step_conversion_pct": 38.384041910135,
+      "drop_off_users": 3058
+    }
+  ],
+  "biggest_drop_step": "Onboarding completed",
+  "by_channel": [
+    {
+      "channel": "Direct",
+      "signups": 3117,
+      "activated": 1253,
+      "paid": 253,
+      "revenue": 17240.0,
+      "activation_rate_pct": 40.19890920757138,
+      "paid_rate_pct": 8.116778954122553,
+      "revenue_per_signup": 5.530959255694578
+    },
+    {
+      "channel": "Organic Search",
+      "signups": 5236,
+      "activated": 2262,
+      "paid": 460,
+      "revenue": 31766.0,
+      "activation_rate_pct": 43.200916730328494,
+      "paid_rate_pct": 8.78533231474408,
+      "revenue_per_signup": 6.066844919786096
+    },
+    {
+      "channel": "Paid Search",
+      "signups": 4913,
+      "activated": 1872,
+      "paid": 415,
+      "revenue": 30068.0,
+      "activation_rate_pct": 38.102992061876655,
+      "paid_rate_pct": 8.446977406879705,
+      "revenue_per_signup": 6.1200895583146755
+    },
+    {
+      "channel": "Partner",
+      "signups": 1717,
+      "activated": 898,
+      "paid": 239,
+      "revenue": 18665.0,
+      "activation_rate_pct": 52.300524170064065,
+      "paid_rate_pct": 13.91962725684333,
+      "revenue_per_signup": 10.870704717530577
+    },
+    {
+      "channel": "Referral",
+      "signups": 2623,
+      "activated": 1297,
+      "paid": 292,
+      "revenue": 22967.0,
+      "activation_rate_pct": 49.44719786504003,
+      "paid_rate_pct": 11.132291269538698,
+      "revenue_per_signup": 8.75600457491422
+    },
+    {
+      "channel": "Social Ads",
+      "signups": 4394,
+      "activated": 1407,
+      "paid": 246,
+      "revenue": 17078.0,
+      "activation_rate_pct": 32.02093764223942,
+      "paid_rate_pct": 5.598543468365953,
+      "revenue_per_signup": 3.8866636322257624
+    }
+  ],
+  "by_device": [
+    {
+      "device": "Desktop",
+      "signups": 11523,
+      "activated": 5145,
+      "paid": 1183,
+      "revenue": 83274.0,
+      "activation_rate_pct": 44.64983077323614,
+      "paid_rate_pct": 10.26642367439035,
+      "revenue_per_signup": 7.226763863577194
+    },
+    {
+      "device": "Mobile",
+      "signups": 9000,
+      "activated": 3262,
+      "paid": 613,
+      "revenue": 46153.0,
+      "activation_rate_pct": 36.24444444444445,
+      "paid_rate_pct": 6.811111111111111,
+      "revenue_per_signup": 5.128111111111111
+    },
+    {
+      "device": "Tablet",
+      "signups": 1477,
+      "activated": 582,
+      "paid": 109,
+      "revenue": 8357.0,
+      "activation_rate_pct": 39.404197698036555,
+      "paid_rate_pct": 7.379823967501693,
+      "revenue_per_signup": 5.658090724441435
+    }
+  ],
+  "cohorts": [
+    {
+      "cohort_month": "2026-01",
+      "signups": 3481,
+      "activated": 1404,
+      "paid": 268,
+      "activation_rate_pct": 40.33323757540936,
+      "paid_rate_pct": 7.698937087043952
+    },
+    {
+      "cohort_month": "2026-02",
+      "signups": 3429,
+      "activated": 1339,
+      "paid": 287,
+      "activation_rate_pct": 39.04928550597842,
+      "paid_rate_pct": 8.36978710994459
+    },
+    {
+      "cohort_month": "2026-03",
+      "signups": 3930,
+      "activated": 1514,
+      "paid": 326,
+      "activation_rate_pct": 38.524173027989825,
+      "paid_rate_pct": 8.295165394402035
+    },
+    {
+      "cohort_month": "2026-04",
+      "signups": 4087,
+      "activated": 1669,
+      "paid": 382,
+      "activation_rate_pct": 40.8367996085148,
+      "paid_rate_pct": 9.346709077563006
+    },
+    {
+      "cohort_month": "2026-05",
+      "signups": 4584,
+      "activated": 1991,
+      "paid": 411,
+      "activation_rate_pct": 43.43368237347295,
+      "paid_rate_pct": 8.965968586387435
+    },
+    {
+      "cohort_month": "2026-06",
+      "signups": 2489,
+      "activated": 1072,
+      "paid": 231,
+      "activation_rate_pct": 43.06950582563279,
+      "paid_rate_pct": 9.280835676978706
+    }
+  ],
+  "experiment_primary_paid_conversion": {
+    "a_n": 5650,
+    "a_conversions": 469,
+    "a_rate": 0.08300884955752212,
+    "b_n": 5510,
+    "b_conversions": 555,
+    "b_rate": 0.10072595281306715,
+    "abs_lift_pp": 1.7717103255545028,
+    "rel_lift_pct": 21.343631853694966,
+    "ci_abs_pp": [
+      0.6997583205367869,
+      2.8436623305722186
+    ],
+    "ci_rel_pct": [
+      7.923970040788397,
+      36.43194357917168
+    ],
+    "z": 3.2414666495011737,
+    "p_value": 0.0011891634741814094,
+    "chi2": 10.507106039828363,
+    "chi2_p": 0.0011891634741814333,
+    "n_per_arm_for_1pp_mde": 12599,
+    "n_per_arm_for_observed_lift": 4171,
+    "est_extra_paid_per_month": 79.089148932753,
+    "est_extra_revenue_per_month": 6780.968210333587
+  },
+  "experiment_secondary_activation": {
+    "a_n": 5650,
+    "a_conversions": 2227,
+    "a_rate": 0.39415929203539823,
+    "b_n": 5510,
+    "b_conversions": 2505,
+    "b_rate": 0.45462794918330307,
+    "abs_lift_pp": 6.046865714790483,
+    "rel_lift_pct": 15.341172558853277,
+    "ci_abs_pp": [
+      4.215932760653788,
+      7.877798668927179
+    ],
+    "ci_rel_pct": [
+      10.445122890616144,
+      20.454264878920192
+    ],
+    "z": 6.4625236104075405,
+    "p_value": 1.0297096508793402e-10,
+    "chi2": 41.76421141507501,
+    "chi2_p": 1.0297107299698728e-10
+  },
+  "srm": {
+    "chi2": 1.7562724014336917,
+    "p_value": 0.18509014322202366
+  },
+  "segment_checks": {
+    "device": [
+      {
+        "segment": "Desktop",
+        "a_n": 2914,
+        "b_n": 2858,
+        "a_rate_pct": 9.951956074124913,
+        "b_rate_pct": 11.966410076976906,
+        "abs_lift_pp": 2.0144540028519926,
+        "p_value": 0.01426543918867118
+      },
+      {
+        "segment": "Mobile",
+        "a_n": 2350,
+        "b_n": 2298,
+        "a_rate_pct": 6.425531914893617,
+        "b_rate_pct": 8.050478677110531,
+        "abs_lift_pp": 1.624946762216914,
+        "p_value": 0.032451091539656085
+      },
+      {
+        "segment": "Tablet",
+        "a_n": 386,
+        "b_n": 354,
+        "a_rate_pct": 7.253886010362693,
+        "b_rate_pct": 7.909604519774012,
+        "abs_lift_pp": 0.6557185094113183,
+        "p_value": 0.7361890625438772
+      }
+    ],
+    "channel": [
+      {
+        "segment": "Direct",
+        "a_n": 763,
+        "b_n": 795,
+        "a_rate_pct": 6.684141546526867,
+        "b_rate_pct": 11.069182389937108,
+        "abs_lift_pp": 4.38504084341024,
+        "p_value": 0.0024027992434767498
+      },
+      {
+        "segment": "Organic Search",
+        "a_n": 1378,
+        "b_n": 1296,
+        "a_rate_pct": 9.143686502177069,
+        "b_rate_pct": 8.641975308641975,
+        "abs_lift_pp": -0.501711193535094,
+        "p_value": 0.6488656505916457
+      },
+      {
+        "segment": "Paid Search",
+        "a_n": 1249,
+        "b_n": 1248,
+        "a_rate_pct": 6.965572457966374,
+        "b_rate_pct": 11.217948717948719,
+        "abs_lift_pp": 4.252376259982345,
+        "p_value": 0.00021923109727639556
+      },
+      {
+        "segment": "Partner",
+        "a_n": 451,
+        "b_n": 432,
+        "a_rate_pct": 14.855875831485587,
+        "b_rate_pct": 16.666666666666664,
+        "abs_lift_pp": 1.810790835181078,
+        "p_value": 0.4601751162624672
+      },
+      {
+        "segment": "Referral",
+        "a_n": 652,
+        "b_n": 704,
+        "a_rate_pct": 10.276073619631902,
+        "b_rate_pct": 10.9375,
+        "abs_lift_pp": 0.6614263803680978,
+        "p_value": 0.6928483699032526
+      },
+      {
+        "segment": "Social Ads",
+        "a_n": 1157,
+        "b_n": 1035,
+        "a_rate_pct": 6.1365600691443385,
+        "b_rate_pct": 6.3768115942028984,
+        "abs_lift_pp": 0.24025152505855948,
+        "p_value": 0.81655083379915
+      }
+    ]
+  },
+  "guardrails": {
+    "A": {
+      "refund_rate_paid_pct": 4.904051172707889,
+      "revenue_per_user_usd": 6.1776991150442475,
+      "median_time_to_activate_hours": 31.27,
+      "mean_time_to_activate_hours": 35.65501571621015
+    },
+    "B": {
+      "refund_rate_paid_pct": 4.324324324324325,
+      "revenue_per_user_usd": 7.696733212341198,
+      "median_time_to_activate_hours": 29.03,
+      "mean_time_to_activate_hours": 32.115516966067865
+    }
+  },
+  "refund_test": {
+    "abs_diff_pp": -0.5797268483835647,
+    "p_value": 0.6587190470759114
+  },
+  "time_to_activate_mannwhitney_p": 3.383000848289053e-08,
+  "daily_trend": [
+    {
+      "signup_day": "2026-04-01",
+      "variant": "A",
+      "n": 70,
+      "paid": 7,
+      "rate_pct": 10.0
+    },
+    {
+      "signup_day": "2026-04-01",
+      "variant": "B",
+      "n": 62,
+      "paid": 11,
+      "rate_pct": 17.741935483870968
+    },
+    {
+      "signup_day": "2026-04-02",
+      "variant": "A",
+      "n": 75,
+      "paid": 7,
+      "rate_pct": 9.333333333333334
+    },
+    {
+      "signup_day": "2026-04-02",
+      "variant": "B",
+      "n": 71,
+      "paid": 5,
+      "rate_pct": 7.042253521126761
+    },
+    {
+      "signup_day": "2026-04-03",
+      "variant": "A",
+      "n": 81,
+      "paid": 6,
+      "rate_pct": 7.4074074074074066
+    },
+    {
+      "signup_day": "2026-04-03",
+      "variant": "B",
+      "n": 57,
+      "paid": 5,
+      "rate_pct": 8.771929824561402
+    },
+    {
+      "signup_day": "2026-04-04",
+      "variant": "A",
+      "n": 65,
+      "paid": 3,
+      "rate_pct": 4.615384615384616
+    },
+    {
+      "signup_day": "2026-04-04",
+      "variant": "B",
+      "n": 70,
+      "paid": 5,
+      "rate_pct": 7.142857142857142
+    },
+    {
+      "signup_day": "2026-04-05",
+      "variant": "A",
+      "n": 62,
+      "paid": 6,
+      "rate_pct": 9.67741935483871
+    },
+    {
+      "signup_day": "2026-04-05",
+      "variant": "B",
+      "n": 62,
+      "paid": 6,
+      "rate_pct": 9.67741935483871
+    },
+    {
+      "signup_day": "2026-04-06",
+      "variant": "A",
+      "n": 63,
+      "paid": 9,
+      "rate_pct": 14.285714285714285
+    },
+    {
+      "signup_day": "2026-04-06",
+      "variant": "B",
+      "n": 76,
+      "paid": 14,
+      "rate_pct": 18.421052631578945
+    },
+    {
+      "signup_day": "2026-04-07",
+      "variant": "A",
+      "n": 70,
+      "paid": 8,
+      "rate_pct": 11.428571428571429
+    },
+    {
+      "signup_day": "2026-04-07",
+      "variant": "B",
+      "n": 56,
+      "paid": 5,
+      "rate_pct": 8.928571428571429
+    },
+    {
+      "signup_day": "2026-04-08",
+      "variant": "A",
+      "n": 67,
+      "paid": 4,
+      "rate_pct": 5.970149253731343
+    },
+    {
+      "signup_day": "2026-04-08",
+      "variant": "B",
+      "n": 57,
+      "paid": 1,
+      "rate_pct": 1.7543859649122806
+    },
+    {
+      "signup_day": "2026-04-09",
+      "variant": "A",
+      "n": 55,
+      "paid": 2,
+      "rate_pct": 3.6363636363636362
+    },
+    {
+      "signup_day": "2026-04-09",
+      "variant": "B",
+      "n": 68,
+      "paid": 9,
+      "rate_pct": 13.23529411764706
+    },
+    {
+      "signup_day": "2026-04-10",
+      "variant": "A",
+      "n": 65,
+      "paid": 6,
+      "rate_pct": 9.230769230769232
+    },
+    {
+      "signup_day": "2026-04-10",
+      "variant": "B",
+      "n": 56,
+      "paid": 6,
+      "rate_pct": 10.714285714285714
+    },
+    {
+      "signup_day": "2026-04-11",
+      "variant": "A",
+      "n": 73,
+      "paid": 6,
+      "rate_pct": 8.21917808219178
+    },
+    {
+      "signup_day": "2026-04-11",
+      "variant": "B",
+      "n": 66,
+      "paid": 8,
+      "rate_pct": 12.121212121212121
+    },
+    {
+      "signup_day": "2026-04-12",
+      "variant": "A",
+      "n": 88,
+      "paid": 8,
+      "rate_pct": 9.090909090909092
+    },
+    {
+      "signup_day": "2026-04-12",
+      "variant": "B",
+      "n": 60,
+      "paid": 5,
+      "rate_pct": 8.333333333333332
+    },
+    {
+      "signup_day": "2026-04-13",
+      "variant": "A",
+      "n": 73,
+      "paid": 5,
+      "rate_pct": 6.8493150684931505
+    },
+    {
+      "signup_day": "2026-04-13",
+      "variant": "B",
+      "n": 67,
+      "paid": 7,
+      "rate_pct": 10.44776119402985
+    },
+    {
+      "signup_day": "2026-04-14",
+      "variant": "A",
+      "n": 53,
+      "paid": 4,
+      "rate_pct": 7.547169811320755
+    },
+    {
+      "signup_day": "2026-04-14",
+      "variant": "B",
+      "n": 68,
+      "paid": 8,
+      "rate_pct": 11.76470588235294
+    },
+    {
+      "signup_day": "2026-04-15",
+      "variant": "A",
+      "n": 61,
+      "paid": 3,
+      "rate_pct": 4.918032786885246
+    },
+    {
+      "signup_day": "2026-04-15",
+      "variant": "B",
+      "n": 66,
+      "paid": 6,
+      "rate_pct": 9.090909090909092
+    },
+    {
+      "signup_day": "2026-04-16",
+      "variant": "A",
+      "n": 60,
+      "paid": 2,
+      "rate_pct": 3.3333333333333335
+    },
+    {
+      "signup_day": "2026-04-16",
+      "variant": "B",
+      "n": 66,
+      "paid": 3,
+      "rate_pct": 4.545454545454546
+    },
+    {
+      "signup_day": "2026-04-17",
+      "variant": "A",
+      "n": 67,
+      "paid": 5,
+      "rate_pct": 7.462686567164178
+    },
+    {
+      "signup_day": "2026-04-17",
+      "variant": "B",
+      "n": 53,
+      "paid": 2,
+      "rate_pct": 3.7735849056603774
+    },
+    {
+      "signup_day": "2026-04-18",
+      "variant": "A",
+      "n": 71,
+      "paid": 4,
+      "rate_pct": 5.633802816901409
+    },
+    {
+      "signup_day": "2026-04-18",
+      "variant": "B",
+      "n": 69,
+      "paid": 6,
+      "rate_pct": 8.695652173913043
+    },
+    {
+      "signup_day": "2026-04-19",
+      "variant": "A",
+      "n": 62,
+      "paid": 5,
+      "rate_pct": 8.064516129032258
+    },
+    {
+      "signup_day": "2026-04-19",
+      "variant": "B",
+      "n": 56,
+      "paid": 7,
+      "rate_pct": 12.5
+    },
+    {
+      "signup_day": "2026-04-20",
+      "variant": "A",
+      "n": 78,
+      "paid": 10,
+      "rate_pct": 12.82051282051282
+    },
+    {
+      "signup_day": "2026-04-20",
+      "variant": "B",
+      "n": 60,
+      "paid": 3,
+      "rate_pct": 5.0
+    },
+    {
+      "signup_day": "2026-04-21",
+      "variant": "A",
+      "n": 60,
+      "paid": 11,
+      "rate_pct": 18.333333333333332
+    },
+    {
+      "signup_day": "2026-04-21",
+      "variant": "B",
+      "n": 76,
+      "paid": 6,
+      "rate_pct": 7.894736842105263
+    },
+    {
+      "signup_day": "2026-04-22",
+      "variant": "A",
+      "n": 65,
+      "paid": 6,
+      "rate_pct": 9.230769230769232
+    },
+    {
+      "signup_day": "2026-04-22",
+      "variant": "B",
+      "n": 82,
+      "paid": 15,
+      "rate_pct": 18.29268292682927
+    },
+    {
+      "signup_day": "2026-04-23",
+      "variant": "A",
+      "n": 71,
+      "paid": 7,
+      "rate_pct": 9.859154929577464
+    },
+    {
+      "signup_day": "2026-04-23",
+      "variant": "B",
+      "n": 58,
+      "paid": 7,
+      "rate_pct": 12.068965517241379
+    },
+    {
+      "signup_day": "2026-04-24",
+      "variant": "A",
+      "n": 70,
+      "paid": 6,
+      "rate_pct": 8.571428571428571
+    },
+    {
+      "signup_day": "2026-04-24",
+      "variant": "B",
+      "n": 67,
+      "paid": 3,
+      "rate_pct": 4.477611940298507
+    },
+    {
+      "signup_day": "2026-04-25",
+      "variant": "A",
+      "n": 78,
+      "paid": 6,
+      "rate_pct": 7.6923076923076925
+    },
+    {
+      "signup_day": "2026-04-25",
+      "variant": "B",
+      "n": 75,
+      "paid": 9,
+      "rate_pct": 12.0
+    },
+    {
+      "signup_day": "2026-04-26",
+      "variant": "A",
+      "n": 70,
+      "paid": 6,
+      "rate_pct": 8.571428571428571
+    },
+    {
+      "signup_day": "2026-04-26",
+      "variant": "B",
+      "n": 75,
+      "paid": 10,
+      "rate_pct": 13.333333333333334
+    },
+    {
+      "signup_day": "2026-04-27",
+      "variant": "A",
+      "n": 69,
+      "paid": 6,
+      "rate_pct": 8.695652173913043
+    },
+    {
+      "signup_day": "2026-04-27",
+      "variant": "B",
+      "n": 73,
+      "paid": 7,
+      "rate_pct": 9.58904109589041
+    },
+    {
+      "signup_day": "2026-04-28",
+      "variant": "A",
+      "n": 75,
+      "paid": 4,
+      "rate_pct": 5.333333333333334
+    },
+    {
+      "signup_day": "2026-04-28",
+      "variant": "B",
+      "n": 70,
+      "paid": 9,
+      "rate_pct": 12.857142857142856
+    },
+    {
+      "signup_day": "2026-04-29",
+      "variant": "A",
+      "n": 89,
+      "paid": 7,
+      "rate_pct": 7.865168539325842
+    },
+    {
+      "signup_day": "2026-04-29",
+      "variant": "B",
+      "n": 72,
+      "paid": 4,
+      "rate_pct": 5.555555555555555
+    },
+    {
+      "signup_day": "2026-04-30",
+      "variant": "A",
+      "n": 85,
+      "paid": 6,
+      "rate_pct": 7.0588235294117645
+    },
+    {
+      "signup_day": "2026-04-30",
+      "variant": "B",
+      "n": 82,
+      "paid": 15,
+      "rate_pct": 18.29268292682927
+    },
+    {
+      "signup_day": "2026-05-01",
+      "variant": "A",
+      "n": 66,
+      "paid": 4,
+      "rate_pct": 6.0606060606060606
+    },
+    {
+      "signup_day": "2026-05-01",
+      "variant": "B",
+      "n": 51,
+      "paid": 5,
+      "rate_pct": 9.803921568627452
+    },
+    {
+      "signup_day": "2026-05-02",
+      "variant": "A",
+      "n": 74,
+      "paid": 4,
+      "rate_pct": 5.405405405405405
+    },
+    {
+      "signup_day": "2026-05-02",
+      "variant": "B",
+      "n": 74,
+      "paid": 6,
+      "rate_pct": 8.108108108108109
+    },
+    {
+      "signup_day": "2026-05-03",
+      "variant": "A",
+      "n": 72,
+      "paid": 9,
+      "rate_pct": 12.5
+    },
+    {
+      "signup_day": "2026-05-03",
+      "variant": "B",
+      "n": 67,
+      "paid": 8,
+      "rate_pct": 11.940298507462686
+    },
+    {
+      "signup_day": "2026-05-04",
+      "variant": "A",
+      "n": 69,
+      "paid": 2,
+      "rate_pct": 2.898550724637681
+    },
+    {
+      "signup_day": "2026-05-04",
+      "variant": "B",
+      "n": 67,
+      "paid": 4,
+      "rate_pct": 5.970149253731343
+    },
+    {
+      "signup_day": "2026-05-05",
+      "variant": "A",
+      "n": 80,
+      "paid": 5,
+      "rate_pct": 6.25
+    },
+    {
+      "signup_day": "2026-05-05",
+      "variant": "B",
+      "n": 70,
+      "paid": 4,
+      "rate_pct": 5.714285714285714
+    },
+    {
+      "signup_day": "2026-05-06",
+      "variant": "A",
+      "n": 75,
+      "paid": 7,
+      "rate_pct": 9.333333333333334
+    },
+    {
+      "signup_day": "2026-05-06",
+      "variant": "B",
+      "n": 63,
+      "paid": 9,
+      "rate_pct": 14.285714285714285
+    },
+    {
+      "signup_day": "2026-05-07",
+      "variant": "A",
+      "n": 60,
+      "paid": 3,
+      "rate_pct": 5.0
+    },
+    {
+      "signup_day": "2026-05-07",
+      "variant": "B",
+      "n": 53,
+      "paid": 7,
+      "rate_pct": 13.20754716981132
+    },
+    {
+      "signup_day": "2026-05-08",
+      "variant": "A",
+      "n": 80,
+      "paid": 4,
+      "rate_pct": 5.0
+    },
+    {
+      "signup_day": "2026-05-08",
+      "variant": "B",
+      "n": 69,
+      "paid": 5,
+      "rate_pct": 7.246376811594203
+    },
+    {
+      "signup_day": "2026-05-09",
+      "variant": "A",
+      "n": 78,
+      "paid": 3,
+      "rate_pct": 3.8461538461538463
+    },
+    {
+      "signup_day": "2026-05-09",
+      "variant": "B",
+      "n": 50,
+      "paid": 6,
+      "rate_pct": 12.0
+    },
+    {
+      "signup_day": "2026-05-10",
+      "variant": "A",
+      "n": 85,
+      "paid": 11,
+      "rate_pct": 12.941176470588237
+    },
+    {
+      "signup_day": "2026-05-10",
+      "variant": "B",
+      "n": 88,
+      "paid": 6,
+      "rate_pct": 6.8181818181818175
+    },
+    {
+      "signup_day": "2026-05-11",
+      "variant": "A",
+      "n": 69,
+      "paid": 12,
+      "rate_pct": 17.391304347826086
+    },
+    {
+      "signup_day": "2026-05-11",
+      "variant": "B",
+      "n": 76,
+      "paid": 9,
+      "rate_pct": 11.842105263157894
+    },
+    {
+      "signup_day": "2026-05-12",
+      "variant": "A",
+      "n": 77,
+      "paid": 7,
+      "rate_pct": 9.090909090909092
+    },
+    {
+      "signup_day": "2026-05-12",
+      "variant": "B",
+      "n": 70,
+      "paid": 7,
+      "rate_pct": 10.0
+    },
+    {
+      "signup_day": "2026-05-13",
+      "variant": "A",
+      "n": 83,
+      "paid": 6,
+      "rate_pct": 7.228915662650602
+    },
+    {
+      "signup_day": "2026-05-13",
+      "variant": "B",
+      "n": 80,
+      "paid": 6,
+      "rate_pct": 7.5
+    },
+    {
+      "signup_day": "2026-05-14",
+      "variant": "A",
+      "n": 82,
+      "paid": 3,
+      "rate_pct": 3.6585365853658534
+    },
+    {
+      "signup_day": "2026-05-14",
+      "variant": "B",
+      "n": 63,
+      "paid": 11,
+      "rate_pct": 17.46031746031746
+    },
+    {
+      "signup_day": "2026-05-15",
+      "variant": "A",
+      "n": 84,
+      "paid": 6,
+      "rate_pct": 7.142857142857142
+    },
+    {
+      "signup_day": "2026-05-15",
+      "variant": "B",
+      "n": 83,
+      "paid": 16,
+      "rate_pct": 19.27710843373494
+    },
+    {
+      "signup_day": "2026-05-16",
+      "variant": "A",
+      "n": 82,
+      "paid": 9,
+      "rate_pct": 10.975609756097562
+    },
+    {
+      "signup_day": "2026-05-16",
+      "variant": "B",
+      "n": 60,
+      "paid": 3,
+      "rate_pct": 5.0
+    },
+    {
+      "signup_day": "2026-05-17",
+      "variant": "A",
+      "n": 84,
+      "paid": 6,
+      "rate_pct": 7.142857142857142
+    },
+    {
+      "signup_day": "2026-05-17",
+      "variant": "B",
+      "n": 69,
+      "paid": 11,
+      "rate_pct": 15.942028985507244
+    },
+    {
+      "signup_day": "2026-05-18",
+      "variant": "A",
+      "n": 52,
+      "paid": 6,
+      "rate_pct": 11.538461538461538
+    },
+    {
+      "signup_day": "2026-05-18",
+      "variant": "B",
+      "n": 78,
+      "paid": 8,
+      "rate_pct": 10.256410256410255
+    },
+    {
+      "signup_day": "2026-05-19",
+      "variant": "A",
+      "n": 81,
+      "paid": 2,
+      "rate_pct": 2.4691358024691357
+    },
+    {
+      "signup_day": "2026-05-19",
+      "variant": "B",
+      "n": 83,
+      "paid": 10,
+      "rate_pct": 12.048192771084338
+    },
+    {
+      "signup_day": "2026-05-20",
+      "variant": "A",
+      "n": 83,
+      "paid": 6,
+      "rate_pct": 7.228915662650602
+    },
+    {
+      "signup_day": "2026-05-20",
+      "variant": "B",
+      "n": 67,
+      "paid": 3,
+      "rate_pct": 4.477611940298507
+    },
+    {
+      "signup_day": "2026-05-21",
+      "variant": "A",
+      "n": 77,
+      "paid": 7,
+      "rate_pct": 9.090909090909092
+    },
+    {
+      "signup_day": "2026-05-21",
+      "variant": "B",
+      "n": 81,
+      "paid": 12,
+      "rate_pct": 14.814814814814813
+    },
+    {
+      "signup_day": "2026-05-22",
+      "variant": "A",
+      "n": 74,
+      "paid": 8,
+      "rate_pct": 10.81081081081081
+    },
+    {
+      "signup_day": "2026-05-22",
+      "variant": "B",
+      "n": 81,
+      "paid": 2,
+      "rate_pct": 2.4691358024691357
+    },
+    {
+      "signup_day": "2026-05-23",
+      "variant": "A",
+      "n": 80,
+      "paid": 10,
+      "rate_pct": 12.5
+    },
+    {
+      "signup_day": "2026-05-23",
+      "variant": "B",
+      "n": 83,
+      "paid": 7,
+      "rate_pct": 8.433734939759036
+    },
+    {
+      "signup_day": "2026-05-24",
+      "variant": "A",
+      "n": 65,
+      "paid": 5,
+      "rate_pct": 7.6923076923076925
+    },
+    {
+      "signup_day": "2026-05-24",
+      "variant": "B",
+      "n": 72,
+      "paid": 5,
+      "rate_pct": 6.944444444444445
+    },
+    {
+      "signup_day": "2026-05-25",
+      "variant": "A",
+      "n": 74,
+      "paid": 7,
+      "rate_pct": 9.45945945945946
+    },
+    {
+      "signup_day": "2026-05-25",
+      "variant": "B",
+      "n": 76,
+      "paid": 9,
+      "rate_pct": 11.842105263157894
+    },
+    {
+      "signup_day": "2026-05-26",
+      "variant": "A",
+      "n": 72,
+      "paid": 3,
+      "rate_pct": 4.166666666666666
+    },
+    {
+      "signup_day": "2026-05-26",
+      "variant": "B",
+      "n": 78,
+      "paid": 9,
+      "rate_pct": 11.538461538461538
+    },
+    {
+      "signup_day": "2026-05-27",
+      "variant": "A",
+      "n": 90,
+      "paid": 8,
+      "rate_pct": 8.88888888888889
+    },
+    {
+      "signup_day": "2026-05-27",
+      "variant": "B",
+      "n": 77,
+      "paid": 9,
+      "rate_pct": 11.688311688311687
+    },
+    {
+      "signup_day": "2026-05-28",
+      "variant": "A",
+      "n": 85,
+      "paid": 6,
+      "rate_pct": 7.0588235294117645
+    },
+    {
+      "signup_day": "2026-05-28",
+      "variant": "B",
+      "n": 69,
+      "paid": 3,
+      "rate_pct": 4.3478260869565215
+    },
+    {
+      "signup_day": "2026-05-29",
+      "variant": "A",
+      "n": 68,
+      "paid": 8,
+      "rate_pct": 11.76470588235294
+    },
+    {
+      "signup_day": "2026-05-29",
+      "variant": "B",
+      "n": 65,
+      "paid": 4,
+      "rate_pct": 6.153846153846154
+    },
+    {
+      "signup_day": "2026-05-30",
+      "variant": "A",
+      "n": 76,
+      "paid": 8,
+      "rate_pct": 10.526315789473683
+    },
+    {
+      "signup_day": "2026-05-30",
+      "variant": "B",
+      "n": 96,
+      "paid": 6,
+      "rate_pct": 6.25
+    },
+    {
+      "signup_day": "2026-05-31",
+      "variant": "A",
+      "n": 66,
+      "paid": 8,
+      "rate_pct": 12.121212121212121
+    },
+    {
+      "signup_day": "2026-05-31",
+      "variant": "B",
+      "n": 82,
+      "paid": 8,
+      "rate_pct": 9.75609756097561
+    },
+    {
+      "signup_day": "2026-06-01",
+      "variant": "A",
+      "n": 70,
+      "paid": 5,
+      "rate_pct": 7.142857142857142
+    },
+    {
+      "signup_day": "2026-06-01",
+      "variant": "B",
+      "n": 68,
+      "paid": 4,
+      "rate_pct": 5.88235294117647
+    },
+    {
+      "signup_day": "2026-06-02",
+      "variant": "A",
+      "n": 76,
+      "paid": 7,
+      "rate_pct": 9.210526315789473
+    },
+    {
+      "signup_day": "2026-06-02",
+      "variant": "B",
+      "n": 78,
+      "paid": 8,
+      "rate_pct": 10.256410256410255
+    },
+    {
+      "signup_day": "2026-06-03",
+      "variant": "A",
+      "n": 84,
+      "paid": 7,
+      "rate_pct": 8.333333333333332
+    },
+    {
+      "signup_day": "2026-06-03",
+      "variant": "B",
+      "n": 78,
+      "paid": 6,
+      "rate_pct": 7.6923076923076925
+    },
+    {
+      "signup_day": "2026-06-04",
+      "variant": "A",
+      "n": 87,
+      "paid": 9,
+      "rate_pct": 10.344827586206897
+    },
+    {
+      "signup_day": "2026-06-04",
+      "variant": "B",
+      "n": 91,
+      "paid": 10,
+      "rate_pct": 10.989010989010989
+    },
+    {
+      "signup_day": "2026-06-05",
+      "variant": "A",
+      "n": 64,
+      "paid": 8,
+      "rate_pct": 12.5
+    },
+    {
+      "signup_day": "2026-06-05",
+      "variant": "B",
+      "n": 91,
+      "paid": 7,
+      "rate_pct": 7.6923076923076925
+    },
+    {
+      "signup_day": "2026-06-06",
+      "variant": "A",
+      "n": 70,
+      "paid": 2,
+      "rate_pct": 2.857142857142857
+    },
+    {
+      "signup_day": "2026-06-06",
+      "variant": "B",
+      "n": 86,
+      "paid": 6,
+      "rate_pct": 6.976744186046512
+    },
+    {
+      "signup_day": "2026-06-07",
+      "variant": "A",
+      "n": 64,
+      "paid": 6,
+      "rate_pct": 9.375
+    },
+    {
+      "signup_day": "2026-06-07",
+      "variant": "B",
+      "n": 81,
+      "paid": 13,
+      "rate_pct": 16.049382716049383
+    },
+    {
+      "signup_day": "2026-06-08",
+      "variant": "A",
+      "n": 76,
+      "paid": 7,
+      "rate_pct": 9.210526315789473
+    },
+    {
+      "signup_day": "2026-06-08",
+      "variant": "B",
+      "n": 85,
+      "paid": 11,
+      "rate_pct": 12.941176470588237
+    },
+    {
+      "signup_day": "2026-06-09",
+      "variant": "A",
+      "n": 82,
+      "paid": 8,
+      "rate_pct": 9.75609756097561
+    },
+    {
+      "signup_day": "2026-06-09",
+      "variant": "B",
+      "n": 97,
+      "paid": 10,
+      "rate_pct": 10.309278350515463
+    },
+    {
+      "signup_day": "2026-06-10",
+      "variant": "A",
+      "n": 98,
+      "paid": 7,
+      "rate_pct": 7.142857142857142
+    },
+    {
+      "signup_day": "2026-06-10",
+      "variant": "B",
+      "n": 60,
+      "paid": 8,
+      "rate_pct": 13.333333333333334
+    },
+    {
+      "signup_day": "2026-06-11",
+      "variant": "A",
+      "n": 63,
+      "paid": 7,
+      "rate_pct": 11.11111111111111
+    },
+    {
+      "signup_day": "2026-06-11",
+      "variant": "B",
+      "n": 71,
+      "paid": 6,
+      "rate_pct": 8.450704225352112
+    },
+    {
+      "signup_day": "2026-06-12",
+      "variant": "A",
+      "n": 76,
+      "paid": 3,
+      "rate_pct": 3.9473684210526314
+    },
+    {
+      "signup_day": "2026-06-12",
+      "variant": "B",
+      "n": 72,
+      "paid": 7,
+      "rate_pct": 9.722222222222223
+    },
+    {
+      "signup_day": "2026-06-13",
+      "variant": "A",
+      "n": 82,
+      "paid": 6,
+      "rate_pct": 7.317073170731707
+    },
+    {
+      "signup_day": "2026-06-13",
+      "variant": "B",
+      "n": 92,
+      "paid": 13,
+      "rate_pct": 14.130434782608695
+    },
+    {
+      "signup_day": "2026-06-14",
+      "variant": "A",
+      "n": 76,
+      "paid": 4,
+      "rate_pct": 5.263157894736842
+    },
+    {
+      "signup_day": "2026-06-14",
+      "variant": "B",
+      "n": 68,
+      "paid": 6,
+      "rate_pct": 8.823529411764707
+    },
+    {
+      "signup_day": "2026-06-15",
+      "variant": "A",
+      "n": 76,
+      "paid": 8,
+      "rate_pct": 10.526315789473683
+    },
+    {
+      "signup_day": "2026-06-15",
+      "variant": "B",
+      "n": 76,
+      "paid": 8,
+      "rate_pct": 10.526315789473683
+    },
+    {
+      "signup_day": "2026-06-16",
+      "variant": "A",
+      "n": 72,
+      "paid": 7,
+      "rate_pct": 9.722222222222223
+    },
+    {
+      "signup_day": "2026-06-16",
+      "variant": "B",
+      "n": 79,
+      "paid": 7,
+      "rate_pct": 8.860759493670885
+    }
+  ],
+  "validation_checks": {
+    "raw_users_dedupe_to_clean": true,
+    "raw_events_dedupe_to_clean": true,
+    "funnel_monotonic_decreasing": true,
+    "paid_equals_event_count": true,
+    "experiment_arms_sum_to_eligible": true,
+    "no_user_in_both_arms": true,
+    "revenue_only_for_paid": true
+  }
+}
