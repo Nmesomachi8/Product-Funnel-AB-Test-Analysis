@@ -3,11 +3,8 @@
 **Esther Odinihu** · Data Analyst — SQL · Power BI (PL-300) · Excel · Python (learning)
 [GitHub](https://github.com/Nmesomachi8) · [LinkedIn](https://www.linkedin.com/in/esther-odinihu-254719371)
 
-> **About this project, honestly:** SQL, Power BI and Excel are my strengths. I am building my
-> Python skills, and this is a guided learning project — how I'm learning pandas and
-> experimentation. The notebook explains every code block in plain English and sticks to
-> simple operations (`read_csv`, filtering, `groupby`, `merge`, `pivot`) that I can walk
-> through line by line. See [`docs/interview-talk-track.md`](docs/interview-talk-track.md).
+> SQL, Power BI and Excel are my core strengths. This project extends that toolkit with
+> Python (pandas) for funnel diagnostics and A/B test analysis.
 
 ## Business questions
 
@@ -92,7 +89,7 @@ sql/               5 PostgreSQL queries (funnel, segments, cohorts, experiment, 
 notebooks/         executed, beginner-friendly analysis notebook
 scripts/           data generation, validation analysis, chart builder
 images/            5 charts embedded above
-docs/              interview talk track + validation summary
+docs/              validation summary
 validation/        results.json (every headline number, machine-readable)
 ```
 
